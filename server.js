@@ -1,4 +1,5 @@
 const http = require("node:http");
+const products = require("./datas.json");
 
 const server = http.createServer((req, res) => {
   console.log("Request Receive");
